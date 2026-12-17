@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011407-AAF1-LongEvenCycleRamseyRatioTendsToColoursMinusOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "985ea9366ca94bc30856722272f2ba011961c62109765356be3e395117f52ddf",
+      "source": {
+        "revision": "2343bf57fea46d9dec56c39d271b8e5478541989",
+        "path": "README.md",
+        "sha256": "7ed56f5f34e9c53898553e74b50a8950bf4fa815f3f1f2a1b105c64a0b010b10",
+        "authors": [
+          "Charlotte Knierim",
+          "Pascal Su"
+        ],
+        "locator": "Section 6, printed and PDF page 16, final paragraph before Acknowledgements. The lower bound to be matched appears in section 1, page 2.",
+        "prior_credit": "Sun, Yang, Xu and Li established the lower bound whose leading coefficient is at issue. Davies, Jenssen and Roberts improved the asymptotic upper bound. Knierim and Su strengthened the upper bound and explicitly asked for one matching the lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the known asymptotic lower bound give the leading term for long even cycles? More precisely, for each fixed number of colours $k\\ge 4$, does\n$$\\lim_{n\\to\\infty}\\frac{R_k(C_{2n})}{2n}=k-1$$\nhold?",
+          "title": "Matching the asymptotic lower bound for multicolour Ramsey numbers of long even cycles",
+          "value": "The target expresses a match of the leading coefficients when the palette is fixed and the even cycle grows. The normalisation uses the full cycle length."
+        },
+        "zh": {
+          "statement": "已知渐近下界能否确定长偶圈 Ramsey 数的首项？具体来说，对每个固定的颜色数 $k\\ge 4$，是否有\n$$\\lim_{n\\to\\infty}\\frac{R_k(C_{2n})}{2n}=k-1\\,?$$",
+          "title": "长偶圈多色 Ramsey 数能否达到已知渐近下界？",
+          "value": "目标要求固定颜色数并增大偶圈长度时，上下界的首项系数一致。分母是偶圈的完整长度。"
+        }
+      }
+    }
+  }
 }
